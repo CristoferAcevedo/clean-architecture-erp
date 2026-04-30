@@ -32,6 +32,7 @@ El proyecto sigue Clean Architecture:
 
 ## 📁 Estructura del proyecto
 
+```bash
 clean-architecture-erp/
 │
 ├── src/
@@ -65,6 +66,7 @@ clean-architecture-erp/
 ├── .gitignore
 ├── package.json
 └── README.md
+```
 
 ---
 
