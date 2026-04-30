@@ -71,7 +71,7 @@ clean-architecture-erp/
 ## ⚙️ Instalación
 
 ```bash
-git clone https://github.com/tu-usuario/clean-architecture-erp.git
+git clone https://github.com/CristoferAcevedo/clean-architecture-erp.git
 cd clean-architecture-erp
 npm install
 ```
