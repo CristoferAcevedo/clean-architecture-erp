@@ -36,29 +36,29 @@ El proyecto sigue Clean Architecture:
 clean-architecture-erp/
 │
 ├── src/
-│ ├── domain/
-│ │ ├── entities/
-│ │ └── repositories/
-│ │
-│ ├── application/
-│ │ └── use-cases/
-│ │ ├── usuario/
-│ │ ├── producto/
-│ │ └── factura/
-│ │
-│ ├── infrastructure/
-│ │ ├── database/
-│ │ ├── repositories/
-│ │ └── services/
-│ │
-│ ├── presentation/
-│ │ ├── controllers/
-│ │ ├── routes/
-│ │ └── server.ts
-│ │
-│ ├── middlewares/
-│ ├── config/
-│ └── app.ts
+│   ├── domain/
+│   │   ├── entities/
+│   │   └── repositories/
+│   │
+│   ├── application/
+│   │   └── use-cases/
+│   │       ├── usuario/
+│   │       ├── producto/
+│   │       └── factura/
+│   │
+│   ├── infrastructure/
+│   │   ├── database/
+│   │   ├── repositories/
+│   │   └── services/
+│   │
+│   ├── presentation/
+│   │   ├── controllers/
+│   │   ├── routes/
+│   │   └── server.ts
+│   │
+│   ├── middlewares/
+│   ├── config/
+│   └── app.ts
 │
 ├── tests/
 │
@@ -76,4 +76,5 @@ clean-architecture-erp/
 git clone https://github.com/CristoferAcevedo/clean-architecture-erp.git
 cd clean-architecture-erp
 npm install
+npm run dev
 ```
