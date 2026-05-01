@@ -1,13 +1,14 @@
 import { Request,Response } from "express";
 import { RegisterUserDTO } from "../../domain/dtos/auth/registerUser.dto";
-import { AuthRepository } from "../../domain/repositories/auth.repository";
+// import { AuthRepository } from "../../domain/repositories/auth.repository";
+import { RegisterUser } from "../../aplication/use-cases/register.use-case";
 
 //controllador de usuarios
 export class AuthController {
 
     //constructor de la clase, con inyección de dependencias del repositorio de autenticación
     constructor(
-        private readonly authRepository: AuthRepository
+        private readonly registerUseCase: RegisterUser
     ){}
 
     //método para el login de usuarios
@@ -24,7 +25,7 @@ export class AuthController {
             return res.status(400).json({ error });
         }
 
-        this.authRepository.register(registerDto!)
+        this.registerUseCase.execute(registerDto!)
             .then((user) => {
                 res.status(201).json({ message: 'User registered successfully', user });
             })
