@@ -1,10 +1,11 @@
+import { LoginUserDto } from "../dtos/auth/loginUser.dto";
 import { RegisterUserDTO } from "../dtos/auth/registerUser.dto";
 import { UserEntity } from "../entities/user.entity";
 
 
 export abstract class AuthDataSource {
 
-    // abstract login(loginDto: LoginUserDTO): Promise<UserEntity>;
+    abstract login(loginDto: LoginUserDto): Promise<UserEntity>;
 
     abstract register(registerUserDto:RegisterUserDTO): Promise<UserEntity>;
 }
